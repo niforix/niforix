@@ -71,7 +71,7 @@ The versions below were inspected directly from `package.json` and `node_modules
 
 | Package | `package.json` Spec | Installed Version | Role |
 | :--- | :--- | :--- | :--- |
-| `eslint` | `^10` | `10.16.0` | Static code analysis |
+| `eslint` | `^9.39.5` | `9.39.5` | Static code analysis (aligned with `eslint-config-next@16.5.0` peer dependencies) |
 | `eslint-config-next` | `16.5.0` | `16.5.0` | Next.js Core Web Vitals, TypeScript, and React 19 hooks rules |
 
 ---

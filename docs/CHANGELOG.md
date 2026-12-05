@@ -7,6 +7,14 @@ Record meaningful architectural, design system, schema, dependency, and CMS work
 
 ---
 
+## [2026-12-05] — Align ESLint Peer Dependency (`^9.39.5`) for Clean Vercel Builds
+
+- **Change:** Pinned `eslint` devDependency to `^9.39.5` in `package.json` (`package-lock.json` updated) and updated `docs/TECH_STACK.md`.
+- **Reason:** Eliminate `ERESOLVE` peer dependency warnings during Vercel `npm install` caused by `eslint@10` conflicting with `eslint-plugin-import`, `eslint-plugin-jsx-a11y`, and `eslint-plugin-react` inside `eslint-config-next@16.5.0`.
+- **Affected Areas:** `package.json`, `package-lock.json`, `docs/{TECH_STACK,CHANGELOG}.md`.
+
+---
+
 ## [2026-12-04] — Server-Side Admin Sign-In, Redirect Loop Fix & Database Mutation Hardening
 
 - **Change:**
