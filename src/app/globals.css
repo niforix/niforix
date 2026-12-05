@@ -1,26 +1,254 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ==========================================================================
+   NIFORIX DESIGN SYSTEM — CENTRAL SEMANTIC TOKENS
+   Light mode: white-led, layered-black ink hierarchy.
+   Dark mode: derived from the hero stage colour (#06070C deep navy-black).
+   Official Brand Colours: Brand Blue (#1A1F71) & Brand Yellow (#F7B600).
+   ========================================================================== */
+
 :root {
+  /* Official Brand Tokens */
+  --brand-blue: #1a1f71;
+  --brand-blue-hover: #111552;
+  --brand-blue-subtle: #eef1fa;
+  --brand-yellow: #f7b600;
+  --brand-yellow-subtle: #fef8e6;
+
+  /* Light Mode Semantic Palette — Crisp White + Layered Black Ink Hierarchy */
   --background: #ffffff;
-  --foreground: #171717;
+  --background-secondary: #f4f5f7;
+  --background-alternate: #f1f2f4;
+  --surface-tint: #eaeff9;
+  --surface-footer: #0e1116;
+
+  /* Hero stage (light mode) */
+  --hero-surface: #f5f6fb;
+  --hero-scrim-rgb: 245 246 251;
+  --hero-scrim-strength: 0.6;
+
+  /* Layered Blacks: Pure Black -> Deep Charcoal -> Dark Slate -> Muted Body */
+  --ink-strong: #000000;
+  --foreground: #0e1116;
+  --ink-lead: #1d1e21;
+  --foreground-secondary: #4f4f50;
+  --muted-foreground: #71717a;
+
+  --card: #ffffff;
+  --card-foreground: #0e1116;
+  --popover: #ffffff;
+  --popover-foreground: #0e1116;
+
+  --primary: #1a1f71;
+  --primary-hover: #111552;
+  --primary-foreground: #ffffff;
+
+  --secondary: #f1f2f4;
+  --secondary-foreground: #000000;
+
+  --muted: #f1f2f4;
+  --accent: #f7b600;
+  --accent-foreground: #0e1116;
+
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+
+  --border: #e5e7eb;
+  --input: #d4d7dd;
+  --ring: #1a1f71;
+
+  /* Restrained Corporate & Apple-Inspired Radius Scale */
+  --radius-control: 0.5rem;     /* 8px  - small controls & compact pills */
+  --radius-button: 0.5625rem;   /* 9px  - crisp corporate buttons & inputs */
+  --radius-card: 1.125rem;      /* 18px - standard cards */
+  --radius-feature: 1.25rem;    /* 20px - feature showcase containers */
+  --radius-section: 1.5rem;     /* 24px - large visual stages */
+
+  /* Soft Architectural Elevation Shadows */
+  --shadow-xs: 0 1px 2px 0 rgb(14 17 22 / 0.04);
+  --shadow-sm: 0 2px 12px 0 rgb(14 17 22 / 0.06);
+  --shadow-md: 0 8px 28px -6px rgb(14 17 22 / 0.10), 0 2px 6px -2px rgb(14 17 22 / 0.04);
+}
+
+.dark {
+  /* Dark Mode — palette taken from the hero stage (#06070C base, #13172B glow) */
+  --brand-blue: #7d83e8;
+  --brand-blue-hover: #9499ef;
+  --brand-blue-subtle: #161a35;
+  --brand-yellow: #f7b600;
+  --brand-yellow-subtle: #2b2410;
+
+  --background: #06070c;
+  --background-secondary: #0b0d16;
+  --background-alternate: #12162a;
+  --surface-tint: #11152a;
+  --surface-footer: #04050a;
+
+  /* Hero stage (dark mode) */
+  --hero-surface: #06070c;
+  --hero-scrim-rgb: 6 7 12;
+  --hero-scrim-strength: 1;
+
+  --ink-strong: #ffffff;
+  --foreground: #f5f5f7;
+  --ink-lead: #e4e4e7;
+  --foreground-secondary: #a1a1aa;
+  --muted-foreground: #7e7e8a;
+
+  --card: #0b0d16;
+  --card-foreground: #f5f5f7;
+  --popover: #12162a;
+  --popover-foreground: #f5f5f7;
+
+  --primary: #7d83e8;
+  --primary-hover: #9499ef;
+  --primary-foreground: #0c0e18;
+
+  --secondary: #12162a;
+  --secondary-foreground: #f5f5f7;
+
+  --muted: #12162a;
+  --accent: #f7b600;
+  --accent-foreground: #06070c;
+
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+
+  --border: #1f2338;
+  --input: #272c45;
+  --ring: #7d83e8;
+
+  --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.35);
+  --shadow-sm: 0 2px 12px -2px rgb(0 0 0 / 0.45);
+  --shadow-md: 0 12px 32px -10px rgb(0 0 0 / 0.55);
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-background-secondary: var(--background-secondary);
+  --color-background-alternate: var(--background-alternate);
+  --color-surface-tint: var(--surface-tint);
+  --color-surface-footer: var(--surface-footer);
+  --color-hero-surface: var(--hero-surface);
+
+  --color-ink-strong: var(--ink-strong);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-ink-lead: var(--ink-lead);
+  --color-foreground-secondary: var(--foreground-secondary);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-brand-blue: var(--brand-blue);
+  --color-brand-blue-subtle: var(--brand-blue-subtle);
+  --color-brand-yellow: var(--brand-yellow);
+  --color-brand-yellow-subtle: var(--brand-yellow-subtle);
+
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-control: var(--radius-control);
+  --radius-button: var(--radius-button);
+  --radius-card: var(--radius-card);
+  --radius-feature: var(--radius-feature);
+  --radius-section: var(--radius-section);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Base Styling */
+html {
+  scroll-behavior: auto;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+/* Subtle architectural grid background utility */
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--border) 55%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--border) 55%, transparent) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Container width standard */
+.container-corporate {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .container-corporate {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-corporate {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+
+/* Respect reduced motion globally */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

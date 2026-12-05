@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="64%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#F3F5FB"/>
+      <stop offset="100%" stop-color="#E7EAF4"/>
+    </radialGradient>
+    <linearGradient id="rodH" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8A92B2" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#5E6690" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#8A92B2" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="rodV" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5E6690" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#8A92B2" stop-opacity="0.2"/>
+    </linearGradient>
+    <g id="cube">
+      <polygon points="0,-58 52,-29 0,0 -52,-29" fill="#FFFFFF" stroke="#C5CBE0" stroke-width="1.2"/>
+      <polygon points="-52,-29 0,0 0,60 -52,31" fill="#E4E8F4" stroke="#C5CBE0" stroke-width="1.2"/>
+      <polygon points="52,-29 0,0 0,60 52,31" fill="#D3D9EB" stroke="#C5CBE0" stroke-width="1.2"/>
+    </g>
+    <g id="cubeSm">
+      <polygon points="0,-40 36,-20 0,0 -36,-20" fill="#FFFFFF" stroke="#C5CBE0" stroke-width="1.2"/>
+      <polygon points="-36,-20 0,0 0,42 -36,22" fill="#E4E8F4" stroke="#C5CBE0" stroke-width="1.2"/>
+      <polygon points="36,-20 0,0 0,42 36,22" fill="#D3D9EB" stroke="#C5CBE0" stroke-width="1.2"/>
+    </g>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+
+  <g stroke-linecap="round">
+    <line x1="430" y1="300" x2="650" y2="210" stroke="url(#rodH)" stroke-width="3"/>
+    <line x1="650" y1="210" x2="860" y2="305" stroke="url(#rodH)" stroke-width="3"/>
+    <line x1="860" y1="305" x2="1080" y2="215" stroke="url(#rodH)" stroke-width="3"/>
+    <line x1="1080" y1="215" x2="1300" y2="310" stroke="url(#rodH)" stroke-width="3"/>
+    <line x1="1300" y1="310" x2="1520" y2="220" stroke="url(#rodH)" stroke-width="2.5"/>
+    <line x1="320" y1="520" x2="540" y2="430" stroke="url(#rodH)" stroke-width="2.5"/>
+    <line x1="650" y1="485" x2="860" y2="585" stroke="url(#rodH)" stroke-width="3"/>
+    <line x1="860" y1="585" x2="1080" y2="490" stroke="url(#rodH)" stroke-width="3"/>
+    <line x1="1080" y1="490" x2="1300" y2="590" stroke="url(#rodH)" stroke-width="3"/>
+    <line x1="1300" y1="590" x2="1540" y2="495" stroke="url(#rodH)" stroke-width="2.5"/>
+    <line x1="540" y1="720" x2="760" y2="825" stroke="url(#rodH)" stroke-width="2.5"/>
+    <line x1="860" y1="865" x2="1080" y2="765" stroke="url(#rodH)" stroke-width="3"/>
+    <line x1="1080" y1="765" x2="1300" y2="860" stroke="url(#rodH)" stroke-width="2.5"/>
+    <line x1="430" y1="330" x2="430" y2="595" stroke="url(#rodV)" stroke-width="2.5"/>
+    <line x1="650" y1="240" x2="650" y2="485" stroke="url(#rodV)" stroke-width="3"/>
+    <line x1="860" y1="335" x2="860" y2="585" stroke="url(#rodV)" stroke-width="3"/>
+    <line x1="1080" y1="245" x2="1080" y2="490" stroke="url(#rodV)" stroke-width="3"/>
+    <line x1="1300" y1="340" x2="1300" y2="590" stroke="url(#rodV)" stroke-width="3"/>
+    <line x1="1520" y1="250" x2="1520" y2="500" stroke="url(#rodV)" stroke-width="2.5"/>
+    <line x1="860" y1="615" x2="860" y2="865" stroke="url(#rodV)" stroke-width="2.5"/>
+    <line x1="1080" y1="520" x2="1080" y2="765" stroke="url(#rodV)" stroke-width="3"/>
+    <line x1="1300" y1="620" x2="1300" y2="860" stroke="url(#rodV)" stroke-width="2.5"/>
+  </g>
+
+  <use href="#cube" x="430" y="300" opacity="0.85"/>
+  <use href="#cube" x="650" y="210"/>
+  <use href="#cube" x="860" y="305"/>
+  <use href="#cube" x="1080" y="215"/>
+  <use href="#cube" x="1300" y="310" opacity="0.92"/>
+  <use href="#cubeSm" x="1520" y="220" opacity="0.8"/>
+  <use href="#cubeSm" x="320" y="520" opacity="0.7"/>
+  <use href="#cube" x="430" y="615" opacity="0.8"/>
+  <use href="#cube" x="650" y="485" opacity="0.92"/>
+  <use href="#cube" x="860" y="585" opacity="0.9"/>
+  <use href="#cube" x="1080" y="490" opacity="0.9"/>
+  <use href="#cube" x="1300" y="590" opacity="0.92"/>
+  <use href="#cubeSm" x="1540" y="495" opacity="0.75"/>
+  <use href="#cubeSm" x="540" y="720" opacity="0.7"/>
+  <use href="#cube" x="860" y="865" opacity="0.88"/>
+  <use href="#cube" x="1080" y="765" opacity="0.92"/>
+  <use href="#cubeSm" x="1300" y="860" opacity="0.78"/>
+
+  <circle cx="1080" cy="215" r="4" fill="#F7B600"/>
+  <circle cx="860" cy="585" r="3.5" fill="#1A1F71" opacity="0.8"/>
+</svg>

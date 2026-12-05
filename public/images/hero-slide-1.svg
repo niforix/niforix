@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="46%" r="62%">
+      <stop offset="0%" stop-color="#13172B" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#0A0C14" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#05060A" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="rodH" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8A90A6" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#C8CEE0" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#8A90A6" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="rodV" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D4DAF0" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#5B6178" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="cubeTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#232738"/>
+      <stop offset="100%" stop-color="#161926"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#151824"/>
+      <stop offset="100%" stop-color="#0C0E16"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10121C"/>
+      <stop offset="100%" stop-color="#07080E"/>
+    </linearGradient>
+    <!-- Reusable 3D Isometric Cube (radius 58) -->
+    <g id="isoCube">
+      <polygon points="0,-58 52,-29 0,0 -52,-29" fill="url(#cubeTop)" stroke="#2F354D" stroke-width="1"/>
+      <polygon points="-52,-29 0,0 0,60 -52,31" fill="url(#cubeLeft)" stroke="#23283B" stroke-width="1"/>
+      <polygon points="52,-29 0,0 0,60 52,31" fill="url(#cubeRight)" stroke="#1B1F30" stroke-width="1"/>
+    </g>
+    <g id="isoCubeSm">
+      <polygon points="0,-40 36,-20 0,0 -36,-20" fill="url(#cubeTop)" stroke="#2F354D" stroke-width="1"/>
+      <polygon points="-36,-20 0,0 0,42 -36,22" fill="url(#cubeLeft)" stroke="#23283B" stroke-width="1"/>
+      <polygon points="36,-20 0,0 0,42 36,22" fill="url(#cubeRight)" stroke="#1B1F30" stroke-width="1"/>
+    </g>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#06070B"/>
+  <rect width="1920" height="1080" fill="url(#bgGlow)"/>
+
+  <!-- Structural Isometric Connecting Rods -->
+  <g stroke-linecap="round">
+    <!-- Upper lattice connections -->
+    <line x1="430" y1="300" x2="650" y2="210" stroke="url(#rodH)" stroke-width="3"/>
+    <line x1="650" y1="210" x2="860" y2="305" stroke="url(#rodH)" stroke-width="3"/>
+    <line x1="860" y1="305" x2="1080" y2="215" stroke="url(#rodH)" stroke-width="3"/>
+    <line x1="1080" y1="215" x2="1300" y2="310" stroke="url(#rodH)" stroke-width="3"/>
+    <line x1="1300" y1="310" x2="1520" y2="220" stroke="url(#rodH)" stroke-width="2.5"/>
+
+    <!-- Mid lattice connections -->
+    <line x1="320" y1="520" x2="540" y2="430" stroke="url(#rodH)" stroke-width="2.5"/>
+    <line x1="650" y1="485" x2="860" y2="585" stroke="url(#rodH)" stroke-width="3"/>
+    <line x1="860" y1="585" x2="1080" y2="490" stroke="url(#rodH)" stroke-width="3"/>
+    <line x1="1080" y1="490" x2="1300" y2="590" stroke="url(#rodH)" stroke-width="3"/>
+    <line x1="1300" y1="590" x2="1540" y2="495" stroke="url(#rodH)" stroke-width="2.5"/>
+
+    <!-- Lower lattice connections -->
+    <line x1="540" y1="720" x2="760" y2="825" stroke="url(#rodH)" stroke-width="2.5"/>
+    <line x1="860" y1="865" x2="1080" y2="765" stroke="url(#rodH)" stroke-width="3"/>
+    <line x1="1080" y1="765" x2="1300" y2="860" stroke="url(#rodH)" stroke-width="2.5"/>
+
+    <!-- Vertical pillars -->
+    <line x1="430" y1="330" x2="430" y2="595" stroke="url(#rodV)" stroke-width="2.5"/>
+    <line x1="650" y1="240" x2="650" y2="485" stroke="url(#rodV)" stroke-width="3"/>
+    <line x1="860" y1="335" x2="860" y2="585" stroke="url(#rodV)" stroke-width="3"/>
+    <line x1="1080" y1="245" x2="1080" y2="490" stroke="url(#rodV)" stroke-width="3"/>
+    <line x1="1300" y1="340" x2="1300" y2="590" stroke="url(#rodV)" stroke-width="3"/>
+    <line x1="1520" y1="250" x2="1520" y2="500" stroke="url(#rodV)" stroke-width="2.5"/>
+
+    <line x1="860" y1="615" x2="860" y2="865" stroke="url(#rodV)" stroke-width="2.5"/>
+    <line x1="1080" y1="520" x2="1080" y2="765" stroke="url(#rodV)" stroke-width="3"/>
+    <line x1="1300" y1="620" x2="1300" y2="860" stroke="url(#rodV)" stroke-width="2.5"/>
+  </g>
+
+  <!-- 3D Isometric Cubes -->
+  <use href="#isoCube" x="430" y="300" opacity="0.82"/>
+  <use href="#isoCube" x="650" y="210" opacity="0.95"/>
+  <use href="#isoCube" x="860" y="305"/>
+  <use href="#isoCube" x="1080" y="215"/>
+  <use href="#isoCube" x="1300" y="310" opacity="0.92"/>
+  <use href="#isoCubeSm" x="1520" y="220" opacity="0.75"/>
+
+  <use href="#isoCubeSm" x="320" y="520" opacity="0.65"/>
+  <use href="#isoCube" x="430" y="615" opacity="0.78"/>
+  <use href="#isoCube" x="650" y="485" opacity="0.9"/>
+  <use href="#isoCube" x="860" y="585" opacity="0.88"/>
+  <use href="#isoCube" x="1080" y="490" opacity="0.88"/>
+  <use href="#isoCube" x="1300" y="590" opacity="0.92"/>
+  <use href="#isoCubeSm" x="1540" y="495" opacity="0.72"/>
+
+  <use href="#isoCubeSm" x="540" y="720" opacity="0.68"/>
+  <use href="#isoCube" x="860" y="865" opacity="0.85"/>
+  <use href="#isoCube" x="1080" y="765" opacity="0.92"/>
+  <use href="#isoCubeSm" x="1300" y="860" opacity="0.75"/>
+
+  <!-- Subtle precision Brand Yellow & Brand Blue focal accents -->
+  <circle cx="1080" cy="215" r="3.5" fill="#F7B600" opacity="0.85"/>
+  <circle cx="860" cy="585" r="3" fill="#777CE0" opacity="0.75"/>
+</svg>
