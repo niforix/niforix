@@ -32,8 +32,8 @@ export default async function OurTeamPage() {
             </h1>
             <div className="border-l-[3px] border-brand-blue rounded-bl-[18px] pl-5 py-1">
               <p className="text-base font-normal leading-[1.72] text-foreground-secondary sm:text-[17px]">
-                Our team brings together software developers, systems engineers, data privacy
-                specialists, and technology advisors dedicated to delivering dependable work.
+                Our team brings together app builders, cloud specialists, data privacy
+                advisors, and support staff dedicated to doing dependable work.
               </p>
             </div>
           </div>
@@ -44,8 +44,8 @@ export default async function OurTeamPage() {
       <section className="border-b border-border py-20 lg:py-24">
         <div className="container-corporate space-y-12">
           <SectionHeading
-            title="Leadership and delivery specialists."
-            description="Every profile shown here is published directly by our team to keep information accurate and up to date."
+            title="Leadership and team members."
+            description="Every profile shown here is added directly by our team so information stays accurate and up to date."
           />
 
           {team.length > 0 ? (

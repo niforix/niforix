@@ -11,7 +11,7 @@ export const revalidate = 60;
 export const metadata: Metadata = {
   title: 'Our Work',
   description:
-    'Explore selected software engineering, cloud infrastructure, AI and digital transformation case studies from Niforix.',
+    'See examples of websites, business portals, cloud upgrades, and helpful AI tools built by Niforix.',
 };
 
 export default async function WorkPage() {
@@ -29,7 +29,7 @@ export default async function WorkPage() {
             Technology built to make everyday work easier.
           </h1>
           <p className="max-w-2xl text-base leading-relaxed text-foreground-secondary sm:text-lg">
-            Browse by industry or service to see how we help organisations build better software, move to the cloud, and modernise how they work.
+            Pick an industry or service below to see how we build better tools, move businesses to the cloud, and save teams time.
           </p>
         </div>
       </section>

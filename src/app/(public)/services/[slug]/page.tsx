@@ -112,14 +112,14 @@ export default async function ServiceDetailPage({
       <section className="border-b border-border py-20">
         <div className="container-corporate grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-6 space-y-4">
-            <h2 className="text-2xl font-semibold tracking-tight text-foreground">Overview</h2>
+            <h2 className="text-2xl font-semibold tracking-tight text-foreground">How It Works</h2>
             <p className="text-base leading-relaxed text-foreground-secondary">
               {service.overview}
             </p>
           </div>
 
           <div className="lg:col-span-6 space-y-4 rounded-[var(--radius-feature)] border border-border bg-background-secondary p-7 sm:p-8">
-            <h2 className="text-lg font-semibold text-foreground">Challenges We Address</h2>
+            <h2 className="text-lg font-semibold text-foreground">Problems This Solves</h2>
             <ul className="space-y-3">
               {service.problems_addressed.map((problem, idx) => (
                 <li key={idx} className="flex items-start gap-3 text-sm text-foreground-secondary">
@@ -137,10 +137,10 @@ export default async function ServiceDetailPage({
         <div className="container-corporate space-y-10">
           <div className="max-w-2xl space-y-2">
             <h2 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
-              Core Capabilities
+              What Is Included
             </h2>
             <p className="text-sm sm:text-base text-foreground-secondary">
-              Practical solutions designed around how your team works every day.
+              Clear, practical help shaped around how your team works every day.
             </p>
           </div>
 
@@ -163,7 +163,7 @@ export default async function ServiceDetailPage({
         <div className="container-corporate space-y-10">
           <div className="max-w-2xl space-y-2">
             <h2 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
-              Delivery Approach
+              How We Work Together
             </h2>
             <p className="text-sm sm:text-base text-foreground-secondary">
               How we plan, build, and support your project step by step with clear updates along the way.
@@ -194,7 +194,7 @@ export default async function ServiceDetailPage({
         <section className="border-b border-border bg-background-secondary py-20">
           <div className="container-corporate space-y-10">
             <h2 className="text-2xl font-semibold tracking-tight text-foreground">
-              Related Work
+              Example Projects
             </h2>
             <div className="grid gap-6 md:grid-cols-2">
               {relevantProjects.map((project) => (
@@ -219,7 +219,7 @@ export default async function ServiceDetailPage({
       <section className="py-20">
         <div className="container-corporate space-y-10">
           <h2 className="text-2xl font-semibold tracking-tight text-foreground">
-            Related Services
+            Other Ways We Can Help
           </h2>
           <div className="grid gap-5 md:grid-cols-3">
             {relatedServices.map((rel) => (

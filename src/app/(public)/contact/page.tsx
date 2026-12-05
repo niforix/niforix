@@ -8,7 +8,7 @@ export const revalidate = 60;
 export const metadata: Metadata = {
   title: 'Contact Us',
   description:
-    'Start a project or technology consultation with Niforix. Reach our engineering, cloud, AI and cybersecurity teams.',
+    'Start a project or ask a question with the Niforix team—websites, business apps, cloud hosting, AI tools, or data privacy help.',
 };
 
 export default async function ContactPage({
@@ -35,7 +35,7 @@ export default async function ContactPage({
           <p className="max-w-2xl text-base font-normal leading-[1.7] text-foreground-secondary sm:text-[17px]">
             Whether you need a{' '}
             <strong className="font-semibold text-ink-strong">
-              new website or app, a safer cloud setup, helpful AI tools, or advice on protecting your data
+              new website or app, safer cloud hosting, helpful AI tools, or advice on protecting your customer data
             </strong>
             , tell us what you have in mind and our team will guide you from there.
           </p>

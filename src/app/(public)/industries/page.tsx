@@ -9,7 +9,7 @@ export const revalidate = 60;
 export const metadata: Metadata = {
   title: 'Industries',
   description:
-    'Discover how Niforix delivers sector-aware software, cloud, AI and cybersecurity solutions across financial services, education, healthcare, public sector and more.',
+    'See how Niforix builds clear, dependable websites, apps, cloud hosting, and AI tools for finance, schools, clinics, public agencies, retail, and startups.',
 };
 
 export default async function IndustriesPage() {
@@ -54,7 +54,7 @@ export default async function IndustriesPage() {
               </div>
 
               <div className="mt-6 flex items-center gap-1.5 text-xs font-semibold text-brand-blue">
-                <span>View sector solutions</span>
+                <span>See how we help</span>
                 <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
               </div>
             </Link>

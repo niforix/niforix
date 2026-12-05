@@ -209,7 +209,7 @@ function IndustriesOverviewSection({
 
               <div className="mt-5 inline-flex items-center gap-1 text-xs font-semibold text-ink-strong group-hover:text-brand-blue">
                 <ChevronRight className="h-3.5 w-3.5 text-brand-blue" strokeWidth={2.5} />
-                <span>Sector Solutions</span>
+                <span>See How We Help</span>
               </div>
             </Link>
           ))}
@@ -285,7 +285,7 @@ function FeaturedProjectsSection({
 
                 <div className="flex items-center gap-1 border-t border-border pt-4 text-[13.5px] font-semibold text-ink-strong group-hover:text-brand-blue">
                   <ChevronRight className="h-4 w-4 text-brand-blue transition-transform group-hover:translate-x-0.5" strokeWidth={2.5} />
-                  <span>View Case Study</span>
+                  <span>See Project Details</span>
                 </div>
               </div>
             </Link>
@@ -445,7 +445,7 @@ function BlogPreviewSection({
                 </span>
                 <span className="inline-flex items-center gap-1 font-semibold text-ink-strong group-hover:text-brand-blue">
                   <ChevronRight className="h-3.5 w-3.5 text-brand-blue" strokeWidth={2.5} />
-                  Read Article
+                  Read Post
                 </span>
               </div>
               </div>

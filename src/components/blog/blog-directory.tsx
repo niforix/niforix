@@ -139,7 +139,7 @@ export function BlogDirectory({ articles, categories }: BlogDirectoryProps) {
                     {article.author?.name ? ` · ${article.author.name}` : ''}
                   </span>
                   <span className="inline-flex shrink-0 items-center gap-1 font-semibold text-brand-blue">
-                    Read article
+                    Read post
                     <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
                   </span>
                 </div>

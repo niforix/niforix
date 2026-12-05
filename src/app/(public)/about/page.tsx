@@ -16,7 +16,7 @@ export const revalidate = 60;
 export const metadata: Metadata = {
   title: 'About Us',
   description:
-    'Learn about Niforix—who we are, how we work, and how we build dependable software, cloud, and AI solutions for growing organisations.',
+    'Learn about Niforix—who we are, how we work, and how we build dependable websites, apps, cloud hosting, and AI tools.',
 };
 
 export default async function AboutPage() {
@@ -174,8 +174,8 @@ export default async function AboutPage() {
       <section className="border-b border-border py-20 lg:py-24">
         <div className="container-corporate space-y-12">
           <SectionHeading
-            title="The people behind your technology."
-            description="Meet the developers, cloud specialists, and advisors who plan, build, and support our clients' systems."
+            title="The people behind our work."
+            description="Meet the builders, cloud specialists, and advisors who plan and support our clients' projects."
           />
 
           {team.length > 0 ? (
@@ -253,11 +253,11 @@ export default async function AboutPage() {
                 Looking for a dependable technology partner?
               </h2>
               <p className="text-sm sm:text-base font-normal leading-[1.7] text-foreground-secondary">
-                Tell us what you want to build or improve, and our{' '}
+                Tell us what you want to build or fix, and our{' '}
                 <strong className="font-semibold text-ink-strong">
-                  product and technology team
+                  team
                 </strong>{' '}
-                will help you map out the best way forward.
+                will walk you through clear, practical options.
               </p>
             </div>
             <Button asChild size="lg" className="shrink-0">

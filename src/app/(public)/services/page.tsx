@@ -10,7 +10,7 @@ export const revalidate = 60;
 export const metadata: Metadata = {
   title: 'Services',
   description:
-    'Explore Niforix core technology services: artificial intelligence, software engineering, internet governance & data privacy, IT consulting, managed services and cloud infrastructure.',
+    'See how Niforix helps with custom websites and apps, helpful AI tools, data privacy, IT advice, cloud hosting, and ongoing tech support.',
 };
 
 export default async function ServicesPage() {
@@ -33,8 +33,8 @@ export default async function ServicesPage() {
         />
         <div className="relative z-10 container-corporate max-w-4xl space-y-5">
           <h1 className="text-3xl font-bold tracking-[-0.02em] text-white sm:text-5xl leading-[1.12]">
-            Practical technology services built for{' '}
-            <span className="font-medium italic text-[#EEF1FA]">everyday reliability.</span>
+            Simple, reliable technology built for{' '}
+            <span className="font-medium italic text-[#EEF1FA]">everyday work.</span>
           </h1>
           <p className="max-w-2xl text-base font-light leading-[1.72] text-white/90 sm:text-[17px]">
             Whether you need custom software, helpful AI tools, safer data practices, reliable cloud hosting, or ongoing IT support, we build technology that makes your business easier to run.
@@ -63,7 +63,7 @@ export default async function ServicesPage() {
                 <div className="pt-2">
                   <Button asChild>
                     <Link href={`/services/${service.slug}`}>
-                      <span>Explore Service</span>
+                      <span>See Details</span>
                       <ArrowRight className="h-4 w-4" />
                     </Link>
                   </Button>
@@ -72,7 +72,7 @@ export default async function ServicesPage() {
 
               <div className="lg:col-span-7 space-y-4 border-t border-border pt-6 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
                 <h3 className="text-xs font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-                  What We Deliver
+                  What Is Included
                 </h3>
                 <ul className="grid gap-3 sm:grid-cols-2">
                   {service.capabilities.map((cap, cIdx) => (

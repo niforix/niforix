@@ -13,7 +13,7 @@ export default function NotFound() {
           We couldn&apos;t locate that page.
         </h1>
         <p className="text-sm leading-relaxed text-foreground-secondary sm:text-base">
-          The route you requested may have moved, been unpublished, or no longer exists.
+          The page you are looking for may have moved, been unpublished, or no longer exists.
         </p>
         <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
           <Button asChild>

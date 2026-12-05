@@ -105,8 +105,8 @@ export default async function CareersPage() {
                   No open positions listed right now
                 </h3>
                 <p className="text-sm leading-relaxed text-foreground-secondary">
-                  We do not have any public vacancies open at the moment, but we are always glad to
-                  hear from talented software engineers, cloud specialists, data privacy advisors,
+                  We do not have any open roles listed at the moment, but we are always glad to
+                  hear from talented web and app builders, cloud specialists, data privacy advisors,
                   and IT support professionals. Send us your CV and a short note about what you do
                   best.
                 </p>

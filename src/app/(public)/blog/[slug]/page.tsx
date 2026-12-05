@@ -92,7 +92,7 @@ export default async function ArticleDetailPage({
         <section className="border-t border-border bg-background-secondary py-16">
           <div className="container-corporate space-y-8">
             <h2 className="text-2xl font-semibold tracking-tight text-foreground">
-              Related Blog Posts
+              More From Our Blog
             </h2>
             <div className="grid gap-6 md:grid-cols-3">
               {related.map((item) => (

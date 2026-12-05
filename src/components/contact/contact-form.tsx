@@ -24,7 +24,7 @@ export function ContactForm({ services, defaultService }: ContactFormProps) {
     email: '',
     phone: '',
     organisation: '',
-    service_interest: defaultService || services[0]?.title || 'General Technology Enquiry',
+    service_interest: defaultService || services[0]?.title || 'General Question / Not Sure Yet',
     subject: '',
     project_description: '',
     website_honeypot: '',
@@ -172,7 +172,7 @@ export function ContactForm({ services, defaultService }: ContactFormProps) {
 
       <div className="grid gap-5 sm:grid-cols-2">
         <div className="space-y-2">
-          <Label htmlFor="service_interest">Service of Interest *</Label>
+          <Label htmlFor="service_interest">How Can We Help? *</Label>
           <select
             id="service_interest"
             value={formData.service_interest}
@@ -184,7 +184,7 @@ export function ContactForm({ services, defaultService }: ContactFormProps) {
                 {srv.title}
               </option>
             ))}
-            <option value="General Technology Enquiry">General Technology Enquiry</option>
+            <option value="General Question / Not Sure Yet">General Question / Not Sure Yet</option>
           </select>
         </div>
 
@@ -193,7 +193,7 @@ export function ContactForm({ services, defaultService }: ContactFormProps) {
           <Input
             id="subject"
             required
-            placeholder="e.g., Enterprise Platform Modernisation"
+            placeholder="e.g., New Website, App Upgrade, or Cloud Help"
             value={formData.subject}
             onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
           />
@@ -204,12 +204,12 @@ export function ContactForm({ services, defaultService }: ContactFormProps) {
       </div>
 
       <div className="space-y-2">
-        <Label htmlFor="project_description">Project Description *</Label>
+        <Label htmlFor="project_description">Tell Us About Your Project *</Label>
         <Textarea
           id="project_description"
           required
           rows={5}
-          placeholder="Tell us about your objectives, technical context, and desired timeline..."
+          placeholder="Tell us what you are trying to do, what problem you want to solve, and when you would like to start..."
           value={formData.project_description}
           onChange={(e) => setFormData({ ...formData, project_description: e.target.value })}
         />
@@ -220,7 +220,7 @@ export function ContactForm({ services, defaultService }: ContactFormProps) {
 
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between pt-2">
         <p className="text-xs text-muted-foreground">
-          We treat every enquiry confidentially and respond within one business day.
+          Your details stay private, and our team replies within one business day.
         </p>
         <Button type="submit" size="lg" loading={submitting}>
           <Send className="h-4 w-4" aria-hidden="true" />

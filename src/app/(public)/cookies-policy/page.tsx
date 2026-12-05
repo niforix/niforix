@@ -32,7 +32,7 @@ export default async function CookiesPolicyPage() {
           <section className="space-y-2">
             <h2 className="text-lg font-semibold text-ink-strong">2. How We Use Cookies</h2>
             <p>
-              {settings.site_name} uses strictly necessary cookies for secure administrative authentication sessions and local storage preferences to remember your selected colour theme (Light, Dark, or System).
+              {settings.site_name} uses strictly necessary cookies for secure administrative sign-in sessions and browser storage preferences to remember your chosen theme (Light or Dark).
             </p>
           </section>
 

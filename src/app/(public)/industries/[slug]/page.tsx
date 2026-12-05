@@ -78,7 +78,7 @@ export default async function IndustryDetailPage({
       <section className="border-b border-border py-20">
         <div className="container-corporate grid gap-8 lg:grid-cols-2">
           <div className="rounded-[var(--radius-feature)] border border-border bg-background-secondary p-8 space-y-5">
-            <h2 className="text-xl font-semibold text-foreground">Industry Challenges</h2>
+            <h2 className="text-xl font-semibold text-foreground">Common Challenges</h2>
             <ul className="space-y-3.5">
               {industry.challenges.map((challenge, idx) => (
                 <li key={idx} className="flex items-start gap-3 text-sm leading-relaxed text-foreground-secondary">
@@ -107,7 +107,7 @@ export default async function IndustryDetailPage({
         <section className="py-20">
           <div className="container-corporate space-y-8">
             <h2 className="text-2xl font-semibold tracking-tight text-foreground">
-              Related Work
+              Example Projects
             </h2>
             <div className="grid gap-6 md:grid-cols-2">
               {relatedProjects.map((project) => (

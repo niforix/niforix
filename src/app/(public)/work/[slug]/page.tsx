@@ -96,12 +96,12 @@ export default async function ProjectDetailPage({
         <div className="container-corporate grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-8 space-y-12">
             <div className="space-y-3">
-              <h2 className="text-2xl font-semibold tracking-tight text-foreground">The Challenge</h2>
+              <h2 className="text-2xl font-semibold tracking-tight text-foreground">The Problem</h2>
               <p className="text-base leading-relaxed text-foreground-secondary">{project.challenge}</p>
             </div>
 
             <div className="space-y-3">
-              <h2 className="text-2xl font-semibold tracking-tight text-foreground">Our Solution</h2>
+              <h2 className="text-2xl font-semibold tracking-tight text-foreground">What We Built</h2>
               <p className="text-base leading-relaxed text-foreground-secondary">{project.solution}</p>
             </div>
 
@@ -133,7 +133,7 @@ export default async function ProjectDetailPage({
           <aside className="lg:col-span-4 space-y-6">
             <div className="rounded-[var(--radius-card)] border border-border bg-background-secondary p-6 space-y-5">
               <h3 className="text-sm font-semibold uppercase tracking-wider text-foreground">
-                Key Deliverables
+                What Was Delivered
               </h3>
               <ul className="space-y-2.5">
                 {project.deliverables.map((item, idx) => (
@@ -147,7 +147,7 @@ export default async function ProjectDetailPage({
 
             <div className="rounded-[var(--radius-card)] border border-border bg-card p-6 space-y-4">
               <h3 className="text-sm font-semibold uppercase tracking-wider text-foreground">
-                Technologies
+                Tools Used
               </h3>
               <div className="flex flex-wrap gap-2">
                 {project.technologies.map((tech, idx) => (

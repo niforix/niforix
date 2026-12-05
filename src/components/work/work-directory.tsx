@@ -95,8 +95,8 @@ export function WorkDirectory({ projects, industries, services }: WorkDirectoryP
       {/* Results */}
       {filtered.length === 0 ? (
         <EmptyState
-          title="No matching projects found"
-          description="Try selecting a different industry or service filter to view available work."
+          title="No projects match those filters"
+          description="Try choosing another industry or service above to see available projects."
         />
       ) : (
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -132,7 +132,7 @@ export function WorkDirectory({ projects, industries, services }: WorkDirectoryP
                 </div>
 
                 <div className="flex items-center justify-between border-t border-border pt-4 text-xs font-semibold text-brand-blue">
-                  <span>Read case study</span>
+                  <span>See project details</span>
                   <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
                 </div>
               </div>
